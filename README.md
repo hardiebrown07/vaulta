@@ -4,7 +4,7 @@ Operations software for container self-storage yards: bookings, billing, gate ac
 
 **Live demo:** https://hardiebrown07.github.io/vaulta/
 
-![The 3D isometric yard view](docs/yard.png)
+![The operator dashboard with the 3D yard view](docs/dashboard.png)
 
 ## What it does
 
@@ -13,8 +13,6 @@ Vaulta runs the day-to-day of a container storage business. Operators see their 
 Behind the map it handles the parts of the job that usually live in spreadsheets: monthly invoicing through Xero, Direct Debit collection through GoCardless, a ranked worklist of customers who owe money, automatic fees when a Direct Debit bounces, and revoking a customer's gate code when they fall too far behind.
 
 It was built for, and is in daily use at, two real container yards in Glasgow and Paisley. This repository is a sanitised demo build: it runs entirely on generated sample data with no backend, so nothing in it touches a real customer, invoice or gate.
-
-![The operator dashboard](docs/dashboard.png)
 
 ## How it works
 
