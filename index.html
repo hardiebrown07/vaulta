@@ -11105,7 +11105,7 @@ window.addEventListener('load', () => setTimeout(async () => {
   toggleTestMode(document.getElementById('testModeBtn'));
   { const tb = document.getElementById('testModeBtn'); if (tb) tb.style.display = 'none'; }
   const b = document.getElementById('testModeBanner');
-  if (b) b.textContent = 'Demo build · generated sample data · no live backend, so actions that call Xero, GoCardless or Paxton are disabled';
+  if (b) { b.textContent = 'Demo · sample data, no live backend'; b.style.whiteSpace = 'nowrap'; b.title = 'Actions that call Xero, GoCardless or Paxton are disabled in this demo'; }
 }, 0));
 
 // Load app data without blocking the UI. Customers are quick; invoices and
